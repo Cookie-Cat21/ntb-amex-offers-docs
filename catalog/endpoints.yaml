@@ -9,9 +9,9 @@ source_docs_in_lankawa:
 endpoints:
 - id: ntb_promotions_hub
   method: GET
-  url: https://www.ntb.lk/personal/cards/promotions
-  path: /personal/cards/promotions
-  summary: NTB card promotions hub HTML.
+  url: https://www.nationstrust.com/promotions
+  path: /promotions
+  summary: NTB (Nations Trust Bank) card promotions hub HTML. ntb.lk is dead (NXDOMAIN); bank's real domain is nationstrust.com. Verified 200, no WAF, statelessly reachable 2026-09-14.
   access: html_scrape
 - id: amex_supermarket_offers
   method: GET
