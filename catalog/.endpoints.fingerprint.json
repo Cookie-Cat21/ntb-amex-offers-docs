@@ -1,5 +1,5 @@
 {
-  "sha256": "3bb77c9623a32c749f58d3d804002da278944f8af39c22bf3289866aba5b43f8",
+  "sha256": "f31f54fbf529982e84a39f4ce0e2dcbd270f455b0c22a7d7b51c6089e880f8a6",
   "endpoint_count": 2,
   "endpoints": {
     "amex_supermarket_offers": {
@@ -15,13 +15,12 @@
     "ntb_promotions_hub": {
       "id": "ntb_promotions_hub",
       "method": "GET",
-      "path": "/personal/cards/promotions",
-      "url": "https://www.ntb.lk/personal/cards/promotions",
+      "path": "/promotions",
+      "url": "https://www.nationstrust.com/promotions",
       "status": "live",
       "access": "html_scrape",
-      "summary": "NTB card promotions hub HTML.",
+      "summary": "NTB (Nations Trust Bank) card promotions hub HTML. ntb.lk is dead (NXDOMAIN); bank's real domain is nationstrust.com. Verified 200, no WAF, statelessly reachable 2026-09-14.",
       "pagination": null
     }
-  },
-  "updated": "2026-07-20"
+  }
 }
